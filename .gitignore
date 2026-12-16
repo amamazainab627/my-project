@@ -1,0 +1,6 @@
+﻿.venv/
+__pycache__/
+serviceAccountKey.json
+captured_plates/
+*.pyc
+.env
